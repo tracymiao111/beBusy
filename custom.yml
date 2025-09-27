@@ -1,0 +1,15 @@
+name: my-demo
+persona: researcher
+steps:
+  - type: log
+    text: "$ git clone https://github.com/example/project.git"
+  - type: spinner
+    label: "Setting up environment"
+    duration: 0.8
+  - type: task
+    name: nvidia_smi
+  - type: progress
+    label: "Downloading weights"
+    duration: 1.2
+  - type: task
+    name: pip_install

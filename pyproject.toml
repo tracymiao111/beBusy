@@ -1,0 +1,28 @@
+[build-system]
+requires = ["hatchling>=1.25"]
+build-backend = "hatchling.build"
+
+[project]
+name = "bebusy"
+version = "0.1.0"
+description = "Make your terminal look extremely busy without doing anything."
+readme = "README.md"
+requires-python = ">=3.8"
+license = {text = "MIT"}
+authors = [
+  { name = "beBusy" }
+]
+dependencies = [
+  "PyYAML>=6.0",
+]
+
+[project.urls]
+Homepage = "https://example.com/bebusy"
+Repository = "https://example.com/bebusy.git"
+
+[project.scripts]
+bebusy = "bebusy.cli:main"
+beBusy = "bebusy.cli:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/bebusy"]

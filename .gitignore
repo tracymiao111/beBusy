@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.nox/
+
+# Packaging/build
+build/
+dist/
+*.egg-info/
+
+# Envs/IDE
+.venv/
+venv/
+.env
+.idea/
+.vscode/
+
+# OS
+.DS_Store
+
+# bebusy transcripts
+*.jsonl
